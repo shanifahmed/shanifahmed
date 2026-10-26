@@ -59,7 +59,7 @@
 
 ### 💼 Experience Highlights
 
-**Full-Stack Developer — Public Investment Fund (PIF), Riyadh** · *Jun 2024 – Present*
+**Full-Stack Developer — Public Investment Fund (PIF), Riyadh** · *Jun 2024 – Jun 2026*
 - Lead architect of enterprise Angular 17 & React.js UIs within an Nx Monorepo, serving 1,000+ internal users
 - Built RESTful/GraphQL services with NestJS, containerized microservices (Docker/Kubernetes on GCP), reducing release cycles by 40%
 - Integrated Generative AI (OpenAI API, LangChain, RAG + FAISS) for intelligent document Q&A and analytics
